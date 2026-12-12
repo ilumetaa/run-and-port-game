@@ -1,0 +1,72 @@
+[
+  {
+    "capability": "code",
+    "source": "React/Vite game",
+    "outcome": "Preserve original source byte-for-byte; compile separately",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "assets",
+    "source": "Bundled pixel artwork and fonts",
+    "outcome": "Preserve original relative asset paths in isolated game",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "storage",
+    "source": "Browser localStorage save",
+    "outcome": "Preserve existing save behavior unchanged",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "auth",
+    "source": "No sign-in call sites",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "schema",
+    "source": "No database call sites",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "records",
+    "source": "No database records",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "providers",
+    "source": "Web Audio; no external API calls",
+    "outcome": "Original synthesized audio code unchanged; mute/settings verified, audible output not checked in headless browser",
+    "status": "preserved",
+    "next_action": null
+  },
+  {
+    "capability": "public_endpoints",
+    "source": "Static game only",
+    "outcome": "Serve compiled game through hosting",
+    "status": "verified",
+    "next_action": null
+  },
+  {
+    "capability": "cutover",
+    "source": "No external callbacks or schedules",
+    "outcome": "Not applicable",
+    "status": "not_applicable",
+    "next_action": null
+  },
+  {
+    "capability": "verification",
+    "source": "Browser runtime and source comparison",
+    "outcome": "42 original source/assets files identical; browser placement, linked spin/stop, tabs, help, settings persistence, images and phone rendering passed; project tests and production build passed",
+    "status": "verified",
+    "next_action": null
+  }
+]

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported game
+- Keep `game-source/` byte-for-byte identical to the uploaded game; hosting adaptations belong outside it to preserve original behavior.
+- Compile the isolated game with `scripts/game.vite.config.ts` into `public/game/` before host builds; the home route embeds it so browser-only code and original CSS stay separate from SSR.
+- Keep the original game artwork at its original relative paths as intentional source-controlled game material; changing those paths would require altering original code.

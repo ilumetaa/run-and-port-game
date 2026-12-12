@@ -154,3 +154,12 @@
     color: var(--color-foreground);
   }
 }
+
+/* Isolate the original game's styles and browser runtime from the host. */
+.game-frame {
+  display: block;
+  width: 100%;
+  height: 100dvh;
+  border: 0;
+  background: oklch(0.18 0.025 285);
+}
